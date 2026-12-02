@@ -1,0 +1,17 @@
+{
+    "AP": {
+        "id_apelido": "AP",
+        "razao_social": "Auto Peças Russi EIRELI",
+        "tipo_inscricao": "CNPJ",
+        "documento": "46.114.864/0001-35",
+        "agencia": "2970",
+        "conta": "19630",
+        "dac": "5",
+        "endereco": "Rua Frei Durão",
+        "numero": "162",
+        "complemento": "",
+        "cidade": "São Paulo",
+        "cep": "04274-000",
+        "estado": "SP"
+    }
+}
